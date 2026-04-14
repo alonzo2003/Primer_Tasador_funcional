@@ -1,0 +1,19 @@
+# Archivos que Git no debe subir
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Base de Datos
+*.sqlite3
+*.db
+
+# Entorno
+.env
+
+# IDEs
+.idea/
+.vscode/

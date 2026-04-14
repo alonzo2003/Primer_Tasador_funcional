@@ -1,0 +1,1 @@
+# Limpia la data (ej: quita "RD$" y convierte a int)
